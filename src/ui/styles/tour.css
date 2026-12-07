@@ -1,0 +1,46 @@
+.tour {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+
+.tour-hole {
+  position: fixed;
+  z-index: 41;
+  pointer-events: none;
+  border-radius: 18px;
+  box-shadow: 0 0 0 100vmax rgba(18, 12, 8, 0.72);
+  outline: 2px solid rgba(255, 250, 244, 0.92);
+  transition: top 180ms ease, left 180ms ease, width 180ms ease, height 180ms ease;
+}
+
+.tour-card {
+  position: fixed;
+  z-index: 42;
+  width: min(360px, calc(100vw - 24px));
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(20, 12, 8, 0.35);
+}
+
+.tour-kicker {
+  color: var(--soft);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tour-card h2 { font-size: 1.45rem; }
+.tour-card p { line-height: 1.45; }
+
+.tour-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}

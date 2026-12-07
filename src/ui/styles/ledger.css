@@ -1,0 +1,31 @@
+.ledger { padding: 12px; }
+.tabs { margin-bottom: 12px; }
+.tab-body { display: grid; gap: 12px; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; align-items: end; }
+.filters > .btn { width: auto; justify-self: start; }
+.check-filter { display: flex; flex-direction: row; align-items: center; gap: 8px; }
+.check-filter input { width: auto; }
+.table-wrap { overflow: auto; max-height: 560px; border: 1px solid var(--line); border-radius: 16px; }
+table { width: 100%; border-collapse: collapse; background: #fff; min-width: 760px; }
+caption { text-align: left; font-weight: 700; padding: 10px 12px; caption-side: top; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 0.9rem; }
+th { position: sticky; top: 0; background: #fffaf4; z-index: 1; }
+.products th:first-child { left: 0; z-index: 2; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.flow-name { display: inline-block; margin-left: 6px; color: var(--soft); font-size: 0.75rem; }
+tr.flow-in td.money { color: var(--money); }
+tr.flow-out td.money { color: var(--clay); }
+tr.flow-draw { background: #fff8ea; }
+tr.is-auto { box-shadow: inset 3px 0 0 #e0a106; }
+.formula-card { padding: 12px 14px; display: grid; gap: 6px; }
+.ok-line { color: var(--ok); font-weight: 700; }
+.bad-line { color: var(--clay); font-weight: 700; }
+.pager { justify-content: space-between; }
+.narrow-only { display: none; }
+.op-cards { gap: 8px; }
+.op-card { border: 1px solid var(--line); border-radius: 16px; padding: 10px; display: grid; gap: 4px; background: #fff; }
+.op-card header { display: flex; gap: 8px; justify-content: space-between; }
+.op-card.is-auto { border-color: #e0a106; }
+.note-line { color: var(--soft); display: block; margin-top: 4px; }
+
+.ledger-foot { color: var(--soft); font-size: 0.86rem; }
